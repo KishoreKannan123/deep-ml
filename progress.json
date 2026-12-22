@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:40:25.504Z",
+  "generated_at": "2026-12-22T22:50:07.771Z",
   "items": {
     "problem:1216": {
       "kind": "problem",
@@ -78,6 +78,19 @@
       "last_pushed_at": "2026-12-17T11:40:23.669Z",
       "language": "python",
       "lines": 5
+    },
+    "intuition:running-average": {
+      "kind": "intuition",
+      "id": "running-average",
+      "title": "Average on the go",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/running-average",
+      "path": "intuition/running-average-average-on-the-go",
+      "first_solved_at": "2026-12-22T22:50:06.438Z",
+      "last_pushed_at": "2026-12-22T22:50:06.438Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
